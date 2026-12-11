@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
+import TechCarousel from "@/components/ui/TechCarousel";
 import {
   Code,
   Palette,
@@ -87,63 +88,6 @@ const achievements = [
   { icon: Users, number: "28+", label: "Happy Clients" },
   { icon: Zap, number: "2.6+", label: "Years Experience" },
   { icon: Globe, number: "100%", label: "Client Satisfaction" },
-];
-
-const technologies = [
-  "Google Analytics 4",
-  "Google Search Console",
-  "SEMrush",
-  "Ahrefs",
-  "Screaming Frog",
-  "Yoast SEO",
-  "Rank Tracker",
-  "Canonical Tags",
-  "Schema Markup",
-  "Keyword Research",
-  "Ubersuggest",
-  "ChatGPT (Atlas)",
-  "Emergent",
-  "Blackbox AI",
-  "ComputerX",
-  "Google Tag Manager",
-  "Microsoft Clarity",
-  "Google My Business",
-  "llms.txt",
-  "robots.txt",
-  "sitemap.xml",
-  "Indexification & Crawling",
-  "Google PageSpeed Insights",
-  "GTmetrix",
-  "Bing Webmaster Tools",
-  "Schema Markup Validator",
-  "Robots.txt Tester",
-  "Core Web Vitals",
-  "Mobile-First Indexing",
-  "On-Page SEO",
-  "Technical SEO",
-  "SEO Auditing",
-  "Content Optimization",
-  "Link Building",
-  "AEO",
-  "GEO",
-  "AIO",
-  "SXO",
-  "Gemini",
-  "Claude",
-  "Claude Code",
-  "Claude Cowork",
-  "ElevenLabs",
-  "HyperFrames",
-  "Data Analysis",
-  "Conversion Optimization",
-  "Reporting & Dashboards",
-  "HTML/CSS",
-  "JavaScript",
-  "Website Architecture",
-  "Google Apps Script",
-  "Google Sheets",
-  "Next.js",
-  "Vercel"
 ];
 
 export default function About() {
@@ -366,22 +310,7 @@ export default function About() {
             <h3 className="text-2xl md:text-3xl font-bold text-white mb-8 text-center">
               Technologies I Work With
             </h3>
-            <div className="flex flex-wrap justify-center gap-4">
-              {technologies.map((tech, index) => (
-                <motion.div
-                  key={tech}
-                  initial={{ opacity: 0, scale: 0.8 }}
-                  whileInView={{ opacity: 1, scale: 1 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.1, delay: 0.25 + index * 0.015 }}
-                  className="px-6 py-3 bg-white/5 backdrop-blur-sm border border-white/10 rounded-lg text-white hover:bg-white/10 hover:border-white/30 transition-all duration-200 cursor-default"
-                >
-                  <span className="text-sm md:text-base font-medium">
-                    {tech}
-                  </span>
-                </motion.div>
-              ))}
-            </div>
+            <TechCarousel />
           </div>
         </motion.div>
       </div>

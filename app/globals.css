@@ -229,3 +229,26 @@ html.light [class*="bg-gradient-to-"][class*="from-"]:not([class*="from-black"])
 html.light [class*="bg-gradient-to-"][class*="from-"]:not([class*="from-black"]):not([class*="from-gray"]):not([class*="from-white"]):not([class*="/"]) * {
   color: #ffffff;
 }
+
+/* ===== Technologies carousel ===== */
+@keyframes tech-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.tech-marquee-track {
+  animation: tech-marquee 70s linear infinite;
+}
+.tech-marquee-reverse {
+  animation-direction: reverse;
+}
+.tech-marquee:hover .tech-marquee-track {
+  animation-play-state: paused;
+}
+.tech-marquee-mask {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+}
+@media (prefers-reduced-motion: reduce) {
+  .tech-marquee-track { animation: none; }
+  .tech-marquee-mask { overflow-x: auto !important; }
+}
