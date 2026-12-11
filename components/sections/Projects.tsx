@@ -4,13 +4,16 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import { ExternalLink, Globe, Bot } from "lucide-react";
 
-const FaviconTile = ({ src, name }: { src: string; name: string }) => (
-  <span className="shrink-0 w-10 h-10 rounded-lg bg-white border border-white/20 flex items-center justify-center p-1.5 overflow-hidden">
+const FaviconTile = ({ src, name, bg }: { src: string; name: string; bg?: string }) => (
+  <span
+    className="shrink-0 w-10 h-10 rounded-lg bg-white border border-white/20 flex items-center justify-center p-1.5 overflow-hidden"
+    style={bg ? { backgroundColor: bg } : undefined}
+  >
     <Image src={src} alt={`${name} favicon`} width={32} height={32} className="w-full h-full object-contain" />
   </span>
 );
 
-const websites: { name: string; favicon: string; url: string; industry: string; region: string }[] = [
+const websites: { name: string; favicon: string; tileBg?: string; url: string; industry: string; region: string }[] = [
   { name: "SG Computers", favicon: "/favicons/sgcomputers.png", url: "https://www.sgcomputers.com/", industry: "Managed IT & Cybersecurity", region: "Massachusetts, USA" },
   { name: "aMarketForce", favicon: "/favicons/amarketforce.png", url: "https://www.amarketforce.com/", industry: "B2B Lead Generation", region: "Global" },
   { name: "InsulinHub", favicon: "/favicons/insulinhub.png", url: "https://insulinhub.com/", industry: "Online Pharmacy / eCommerce", region: "USA" },
@@ -21,7 +24,8 @@ const websites: { name: string; favicon: string; url: string; industry: string; 
   { name: "AF Therapy Services", favicon: "/favicons/aftherapy.ico", url: "https://www.aftherapyservices.com.au/", industry: "NDIS Allied Health & Therapy", region: "Perth, WA" },
   { name: "A13 Community Care", favicon: "/favicons/a13.png", url: "https://www.a13communitycare.com.au/", industry: "NDIS Support Coordination", region: "Perth, WA" },
   { name: "SDA Homes WA", favicon: "/favicons/sdahomes.webp", url: "https://sdahomeswa.com.au/", industry: "Specialist Disability Accommodation", region: "Perth, WA" },
-  { name: "Distil Management", favicon: "/favicons/distil.png", url: "https://www.distilmanagement.com.au/", industry: "NDIS Plan Management", region: "Western Australia" },
+  { name: "Distil Management", favicon: "/favicons/distil-icon.png", tileBg: "#1e2950", url: "https://www.distilmanagement.com.au/", industry: "NDIS Plan Management", region: "Western Australia" },
+  { name: "HempCure", favicon: "/favicons/hempcure.png", url: "https://hempcure.com.au/", industry: "Hemp Skincare & eCommerce", region: "Australia" },
 ];
 
 type AiProject = {
@@ -117,7 +121,7 @@ export default function Projects() {
               className="group bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-5 hover:bg-white/10 hover:border-white/30 transition-all duration-200"
             >
               <div className="flex items-center gap-3">
-                <FaviconTile src={site.favicon} name={site.name} />
+                <FaviconTile src={site.favicon} name={site.name} bg={site.tileBg} />
                 <h4 className="text-lg font-bold text-white flex-1">{site.name}</h4>
                 <ExternalLink className="w-4 h-4 text-white/50 group-hover:text-white shrink-0" />
               </div>
