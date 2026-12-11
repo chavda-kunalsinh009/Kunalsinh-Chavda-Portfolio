@@ -84,6 +84,17 @@ const aiCerts: Cert[] = [
 
 const marketingCerts: Cert[] = [
   {
+    title: "On-Page SEO and AI Search Essentials",
+    issuer: "Semrush Academy",
+    logo: "/favicons/semrush.png",
+    image: "/certificates/semrush-on-page-seo-ai-search.webp",
+    date: "Valid until 24 Nov 2027",
+    description:
+      "Semrush Academy certification covering on-page SEO and optimizing content for AI search, passed through the Semrush certification exam.",
+    verifyUrl:
+      "https://static.semrush.com/academy/certificates/d71d8e5970/kunalsinh-chavda_25.pdf",
+  },
+  {
     title: "Digital Marketing Certification",
     issuer: "HubSpot Academy",
     logo: "/favicons/hubspot.png",
