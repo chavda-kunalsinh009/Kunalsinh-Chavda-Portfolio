@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { ExternalLink, Globe, Bot } from "lucide-react";
+import { ExternalLink, Globe, Bot, BookOpen } from "lucide-react";
 
 const FaviconTile = ({ src, name, bg }: { src: string; name: string; bg?: string }) => (
   <span
@@ -185,6 +185,42 @@ export default function Projects() {
             );
           })}
         </div>
+
+        {/* Book */}
+        <h3 className="flex items-center gap-2 text-2xl font-bold text-white mt-16 mb-6">
+          <BookOpen className="w-6 h-6 text-amber-400" /> Book
+        </h3>
+        <motion.a
+          href="/book"
+          target="_blank"
+          rel="noopener noreferrer"
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.2 }}
+          className="group flex flex-col sm:flex-row sm:items-center gap-5 bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-6 hover:bg-white/10 hover:border-white/30 transition-all duration-200"
+        >
+          <span className="shrink-0 w-16 h-24 rounded-md bg-gradient-to-b from-[#6b2316] to-[#2c0d09] border border-amber-300/40 flex items-center justify-center text-amber-200 text-xs font-semibold text-center leading-tight px-1 shadow-lg">
+            कर्म और कलम
+          </span>
+          <span className="flex-1">
+            <span className="flex items-center gap-2">
+              <span className="text-lg font-bold text-white">कर्म और कलम</span>
+              <ExternalLink className="w-4 h-4 text-white/50 group-hover:text-white shrink-0" />
+            </span>
+            <span className="block text-white/70 text-sm leading-relaxed mt-2">
+              A collection of 98 poems in Hindi, Gujarati, Roman Hindi and English. Read it online as a page-turning
+              e-book, with search, bookmarks and adjustable text size.
+            </span>
+            <span className="flex flex-wrap gap-2 mt-4">
+              {["Poetry", "Hindi", "Gujarati", "E-book"].map((t) => (
+                <span key={t} className="px-3 py-1 bg-white/5 border border-white/10 rounded-lg text-white/80 text-xs">
+                  {t}
+                </span>
+              ))}
+            </span>
+          </span>
+        </motion.a>
       </div>
     </section>
   );

@@ -14,6 +14,9 @@ const nextConfig = {
     // Reduce image quality slightly for faster loading
     minimumCacheTTL: 60,
   },
+  async rewrites() {
+    return [{ source: '/book', destination: '/book.html' }]
+  },
   // Enable compression
   compress: true,
   // Enable React strict mode for better development
