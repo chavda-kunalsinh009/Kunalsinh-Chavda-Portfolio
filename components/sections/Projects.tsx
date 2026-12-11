@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { ExternalLink, Globe, Bot, BookOpen } from "lucide-react";
+import { ExternalLink, Globe, Bot, BookOpen, Download } from "lucide-react";
 
 const FaviconTile = ({ src, name, bg }: { src: string; name: string; bg?: string }) => (
   <span
@@ -221,6 +221,13 @@ export default function Projects() {
             </span>
           </span>
         </motion.a>
+        <a
+          href="/karm-aur-kalam.pdf"
+          download="Karm-aur-Kalam.pdf"
+          className="inline-flex items-center gap-2 mt-4 px-5 min-h-11 bg-white/5 border border-white/20 rounded-xl text-white/90 text-sm font-medium hover:bg-white/10 hover:border-white/40 transition-all duration-200"
+        >
+          <Download className="w-4 h-4" /> Download PDF (A5, about 18 MB)
+        </a>
       </div>
     </section>
   );
