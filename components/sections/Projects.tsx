@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import Link from "next/link";
 import { ExternalLink, Globe, Bot, BookOpen, Download } from "lucide-react";
@@ -185,9 +186,13 @@ export default function Projects() {
           transition={{ duration: 0.2 }}
           className="group flex flex-col sm:flex-row sm:items-center gap-5 bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-6 hover:bg-white/10 hover:border-white/30 transition-all duration-200"
         >
-          <span className="shrink-0 w-16 h-24 rounded-md bg-gradient-to-b from-[#6b2316] to-[#2c0d09] border border-amber-300/40 flex items-center justify-center text-amber-200 text-xs font-semibold text-center leading-tight px-1 shadow-lg">
-            कर्म और कलम
-          </span>
+          <Image
+            src="/karm-aur-kalam-cover.webp"
+            alt="Book cover of कर्म और कलम by कलमकार कुनाल"
+            width={640}
+            height={941}
+            className="shrink-0 w-28 sm:w-32 h-auto rounded-md shadow-[0_10px_24px_rgba(37,40,32,0.28)] group-hover:-translate-y-1 transition-transform duration-200"
+          />
           <span className="flex-1">
             <span className="flex items-center gap-2">
               <span className="text-lg font-bold text-white">कर्म और कलम</span>
