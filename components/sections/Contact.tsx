@@ -190,11 +190,11 @@ export default function Contact() {
                       >
                         <Icon className="w-6 h-6 text-white" />
                       </div>
-                      <div className="flex-1">
+                      <div className="flex-1 min-w-0">
                         <div className="text-white/70 text-sm mb-1">
                           {info.label}
                         </div>
-                        <div className="text-white font-semibold text-lg">
+                        <div className="text-white font-semibold text-lg break-words">
                           {info.value}
                         </div>
                       </div>
