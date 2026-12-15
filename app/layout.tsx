@@ -32,7 +32,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Kunalsinh Chavda | SEO Engineer & Digital Marketing Specialist",
+  title: "Kunalsinh Chavda | AI-Driven SEO Engineer & Digital Marketing Specialist",
   description:
     "SEO Engineer with 2.6 years of proven experience - Specializing in organic growth, technical SEO, and digital marketing strategies",
   keywords: [
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     apple: "/apple-touch-icon.png",
   },
   openGraph: {
-    title: "Kunalsinh Chavda | SEO Engineer",
+    title: "Kunalsinh Chavda | AI-Driven SEO Engineer",
     description:
       "SEO Engineer with 2.6 years of proven experience in driving organic growth and improving search engine rankings",
     type: "website",

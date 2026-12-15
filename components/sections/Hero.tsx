@@ -12,7 +12,7 @@ export default function Hero() {
     <section id="home" className="ed-container pt-10 md:pt-16 pb-6">
       <div className="grid lg:grid-cols-[1.1fr_1fr] gap-6 lg:gap-10 items-end">
         <div>
-          <p className="label-mono opacity-70">SEO engineer &amp; AI search specialist</p>
+          <p className="label-mono opacity-70">AI-Driven SEO Engineer · AEO, GEO &amp; AIO</p>
           <h1 className="mt-5 text-4xl sm:text-5xl lg:text-6xl xl:text-[4.25rem] text-balance">
             SEO that gets you <span className="hl">found on Google</span> and <span className="hl">understood by AI.</span>
           </h1>
