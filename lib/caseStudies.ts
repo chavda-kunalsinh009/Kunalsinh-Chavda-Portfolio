@@ -82,7 +82,7 @@ export const caseStudies: CaseStudy[] = [
     summary:
       "A WooCommerce store with demo content, thin metadata and claims that needed checking. The work started with a crawl and audit, then moved to titles, schema, page copy and cleanup that the client's team made live.",
     problem:
-      "The site was close to invisible: very few impressions and an average position far from page one. Titles were generic (the home page title began \"Home Hempcure Store\"), leftover demo content was still on the site, and some product text made claims the business could not support.",
+      "The site was close to invisible: very few impressions and an average position far from page one. Titles were generic (the home page title was just \"Home\" plus the shop name), leftover demo content was still on the site, and some product text made claims the business could not support.",
     groups: [
       {
         title: "Audit and research",
