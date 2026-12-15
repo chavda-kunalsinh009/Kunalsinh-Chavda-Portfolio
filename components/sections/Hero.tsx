@@ -10,7 +10,7 @@ const stats = [
 export default function Hero() {
   return (
     <section id="home" className="ed-container pt-10 md:pt-16 pb-6">
-      <div className="grid lg:grid-cols-[1.25fr_1fr] gap-10 lg:gap-14 items-end">
+      <div className="grid lg:grid-cols-[1.1fr_1fr] gap-6 lg:gap-10 items-end">
         <div>
           <p className="label-mono opacity-70">SEO engineer &amp; AI search specialist</p>
           <h1 className="mt-5 text-5xl sm:text-6xl lg:text-7xl xl:text-[5.5rem] text-balance">
@@ -38,14 +38,13 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="relative rounded-lg overflow-hidden bg-[#1f2a2e] min-h-[22rem] flex items-end justify-center">
+        <div className="relative flex items-end justify-center lg:justify-end">
           <div
             aria-hidden
-            className="absolute inset-0 opacity-40"
+            className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[88%] aspect-square rounded-full"
             style={{
-              backgroundImage:
-                "radial-gradient(rgba(244,240,232,0.55) 1px, transparent 1px)",
-              backgroundSize: "18px 18px",
+              background:
+                "radial-gradient(closest-side, rgba(207,203,191,0.75), rgba(207,203,191,0) 100%)",
             }}
           />
           <Image
@@ -54,7 +53,11 @@ export default function Hero() {
             width={900}
             height={1108}
             priority
-            className="relative w-full max-w-[22rem] h-auto"
+            className="relative w-full max-w-[26rem] lg:max-w-[32rem] h-auto"
+            style={{
+              WebkitMaskImage: "linear-gradient(to bottom, #000 86%, transparent 100%)",
+              maskImage: "linear-gradient(to bottom, #000 86%, transparent 100%)",
+            }}
           />
         </div>
       </div>
