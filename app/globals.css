@@ -236,3 +236,106 @@ span.inline-block[class*="rounded-full"] {
 .ed-btn-ghost:hover {
   background: var(--paper);
 }
+
+/* ===== Highlights, ticker, CTA band, floating button, checklist ===== */
+.hl {
+  background-image: linear-gradient(transparent 58%, rgba(117, 46, 56, 0.24) 58%, rgba(117, 46, 56, 0.24) 92%, transparent 92%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  padding-inline: 0.06em;
+}
+
+@keyframes ticker-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.ticker {
+  overflow: hidden;
+  border-block: 1px solid var(--line);
+  background: var(--paper);
+}
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 45s linear infinite;
+}
+.ticker:hover .ticker-track { animation-play-state: paused; }
+.ticker-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0.95rem 0 0.95rem 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.ticker-dot { color: var(--maroon); }
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track { animation: none; }
+  .ticker { overflow-x: auto; }
+}
+
+.ed-band {
+  background: var(--maroon);
+  color: var(--cream);
+}
+.ed-band h2, .ed-band p { color: var(--cream); }
+.ed-btn-light {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.4rem;
+  border-radius: 3px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  background: var(--cream);
+  color: var(--maroon) !important;
+  border: 1px solid var(--cream);
+  transition: background 0.2s;
+}
+.ed-btn-light:hover { background: #fff; }
+.ed-btn-outline-light {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.4rem;
+  border-radius: 3px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  background: transparent;
+  color: var(--cream) !important;
+  border: 1px solid rgba(244, 240, 232, 0.55);
+  transition: background 0.2s;
+}
+.ed-btn-outline-light:hover { background: rgba(244, 240, 232, 0.12); }
+
+.wa-float {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 40;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 999px;
+  background: #25d366;
+  color: #fff !important;
+  box-shadow: 0 6px 18px rgba(37, 40, 32, 0.28);
+}
+
+.check-row {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+  cursor: pointer;
+}
+.check-row input {
+  margin-top: 0.3rem;
+  width: 1.1rem;
+  height: 1.1rem;
+  flex-shrink: 0;
+  accent-color: var(--maroon);
+}

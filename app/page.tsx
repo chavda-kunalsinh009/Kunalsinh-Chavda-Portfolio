@@ -10,6 +10,9 @@ import Certifications from "@/components/sections/Certifications";
 import Technology from "@/components/sections/Technology";
 import Faq from "@/components/sections/Faq";
 import Contact from "@/components/sections/Contact";
+import Ticker from "@/components/sections/Ticker";
+import CtaBand from "@/components/sections/CtaBand";
+import AiReadiness from "@/components/sections/AiReadiness";
 
 const Rule = () => (
   <div className="ed-container">
@@ -22,12 +25,14 @@ export default function Home() {
     <main className="min-h-screen">
       <Header />
       <Hero />
-      <Rule />
+      <Ticker />
       <Services />
       <Rule />
       <Projects />
-      <Rule />
+      <CtaBand />
       <Process />
+      <Rule />
+      <AiReadiness />
       <Rule />
       <About />
       <Rule />

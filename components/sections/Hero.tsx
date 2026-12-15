@@ -14,7 +14,7 @@ export default function Hero() {
         <div>
           <p className="label-mono opacity-70">SEO engineer &amp; AI search specialist</p>
           <h1 className="mt-5 text-4xl sm:text-5xl lg:text-6xl xl:text-[4.25rem] text-balance">
-            SEO that gets you found on Google and understood by AI.
+            SEO that gets you <span className="hl">found on Google</span> and <span className="hl">understood by AI.</span>
           </h1>
           <p className="mt-6 flex items-center gap-2 label-mono opacity-80">
             <span aria-hidden className="block w-2 h-2 rounded-full bg-[color:var(--maroon)]" />

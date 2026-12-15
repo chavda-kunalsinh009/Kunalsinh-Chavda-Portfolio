@@ -274,6 +274,52 @@ export const caseStudies: CaseStudy[] = [
       "Content gap and near-page-one reports",
     ],
   },
+  {
+    slug: "ndis-plan-management-albany-wa",
+    title: "NDIS plan management provider, Albany WA",
+    sector: "NDIS plan management",
+    region: "Albany, WA",
+    period: "July to August 2026",
+    summary:
+      "A plan management site with the right topics but weak on-page signals. The work covered a page-by-page optimisation plan, answer-first content, FAQ schema, a location correction and monitoring that caught a heading regression.",
+    problem:
+      "The home page title had no location, the main heading had the keyword but no place, and body copy repeated \"NDIS plan manager\" so often it read as keyword stuffing. Nine of ten content images had empty alt text, and four FAQ answers in the page schema still held placeholder text. Later checks showed the site named Perth in its titles while its registered address was in the Albany region.",
+    groups: [
+      {
+        title: "Audit and planning",
+        items: [
+          done("On-page report for the home page with before and after titles, meta description, headings, image alt text, internal links and schema (17/07/2026)."),
+          done("Page-by-page optimisation plan for all 8 core pages, with ready-to-paste copy and the AEO, GEO and AIO reason behind each change (21/07/2026, updated 22/07/2026)."),
+          done("Search Console opportunity report across 18 pages, cross-checked against GA4 sessions, with a ranked action list."),
+          done("Backlink audit, internal linking plan, and a rewrite and redirect plan for the blog posts."),
+        ],
+      },
+      {
+        title: "Content and schema",
+        items: [
+          live("Home page title and meta description rewritten with a location and a call to action, and the main heading updated to include the location (confirmed live in the 23/07/2026 monitoring baseline)."),
+          live("FAQPage schema live on the home and About pages, six questions each, matching the visible answers with no placeholder text (checked 23/07/2026)."),
+          done("Answer-first opening, a direct \"is plan management free?\" block and a \"why choose us\" section drafted for the home page."),
+          done("Blog drafts, including a guide to choosing a plan manager and a plan manager versus support coordinator FAQ with schema."),
+        ],
+      },
+      {
+        title: "Monitoring and corrections",
+        items: [
+          live("Monitoring runs on 23/07/2026 and 24/07/2026 checked all 8 pages for status, titles, canonicals, schema, robots.txt, sitemap and llms.txt."),
+          live("Caught a regression on 24/07/2026: the home heading had changed from the location to \"W.A\", creating a mismatch with the title. Flagged for the client to confirm or revert."),
+          done("Location audit and draft corrections across the 8 pages, because the site's registered address sat in the Albany region while titles and descriptions said Perth. A real testimonial's stated location was deliberately left unchanged."),
+        ],
+      },
+    ],
+    honestNote:
+      "No ranking or traffic change is claimed here. Items marked as drafts were handed over for the client's team to publish, and results were not measured before this work wrapped up.",
+    cardHighlights: [
+      "Page-by-page plan for 8 core pages",
+      "Title, meta and heading rewrites live",
+      "Monitoring caught a heading regression",
+    ],
+  },
 ];
 
 export const getCaseStudy = (slug: string) => caseStudies.find((c) => c.slug === slug);
