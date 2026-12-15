@@ -87,7 +87,7 @@ export default function Projects() {
             Work I&apos;ve Done
           </h2>
           <p className="text-white/70 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
-            Websites I&apos;ve optimized for search and AI visibility, plus the AI software and automations I&apos;ve built.
+            Sites I&apos;ve optimized for search and AI visibility, and the AI tools and automations I&apos;ve built.
           </p>
         </motion.div>
 

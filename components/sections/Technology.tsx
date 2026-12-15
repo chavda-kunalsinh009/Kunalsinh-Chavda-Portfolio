@@ -303,16 +303,16 @@ export default function Technology() {
             TECHNOLOGY STACK
           </span>
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6 tracking-tight">
-            Tools & Technologies
+            The tools
             <br />
             <span className="relative">
-              I Master
+              behind the work
               <span className="absolute inset-0 bg-gradient-to-r from-cyan-400/30 via-blue-400/30 to-purple-400/30 blur-2xl"></span>
             </span>
           </h2>
           <p className="text-white/70 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
-            A comprehensive overview of the technologies, frameworks, and tools
-            I use to build modern, scalable applications.
+            The SEO, analytics, AI and development tools I use day to day to audit
+            sites, ship fixes and report results.
           </p>
         </motion.div>
 

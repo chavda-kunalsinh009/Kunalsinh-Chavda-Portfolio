@@ -21,9 +21,9 @@ export default function Hero() {
             Ahmedabad, India · Working remotely
           </p>
           <p className="mt-6 text-lg leading-relaxed max-w-xl opacity-85">
-            I&apos;m Kunalsinh Chavda, an SEO engineer with 2.6 years of experience. I combine technical SEO and
-            content strategy with <b>AEO, GEO and AIO</b>, so your site ranks on Google and gets quoted in ChatGPT,
-            Gemini and Google AI Overviews.
+            I&apos;m Kunalsinh Chavda, an SEO engineer in Ahmedabad. I pair technical SEO and content strategy with{" "}
+            <b>AEO, GEO and AIO</b>, so your site ranks on Google and gets cited by ChatGPT, Gemini and Google AI
+            Overviews.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/projects" className="ed-btn">

@@ -126,16 +126,16 @@ export default function Contact() {
             GET IN TOUCH
           </span>
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6 tracking-tight">
-            Let's Work
+            Let's improve
             <br />
             <span className="relative">
-              Together
+              your visibility
               <span className="absolute inset-0 bg-gradient-to-r from-purple-400/30 via-cyan-400/30 to-blue-400/30 blur-2xl"></span>
             </span>
           </h2>
           <p className="text-white/70 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
-            Have a project in mind? Let's discuss how we can bring your ideas to
-            life. I'm always open to new opportunities and collaborations.
+            Send me your website and what you want it to achieve. I'll reply with a
+            short plan for what to look at first.
           </p>
         </motion.div>
 

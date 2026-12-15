@@ -84,10 +84,10 @@ const skills = [
 ];
 
 const achievements = [
-  { icon: Award, number: "30+", label: "Websites Optimized Globally" },
-  { icon: Users, number: "28+", label: "Happy Clients" },
-  { icon: Zap, number: "2.6+", label: "Years Experience" },
-  { icon: Globe, number: "100%", label: "Client Satisfaction" },
+  { icon: Award, number: "30+", label: "Websites optimized" },
+  { icon: Users, number: "28+", label: "Clients served" },
+  { icon: Zap, number: "2.6", label: "Years of experience" },
+  { icon: Globe, number: "6", label: "Industries served" },
 ];
 
 export default function About() {
@@ -148,16 +148,16 @@ export default function About() {
             ABOUT ME
           </span>
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6 tracking-tight">
-            Boosting Online
+            Data-led SEO,
             <br />
             <span className="relative">
-              Visibility
+              built for AI search
               <span className="absolute inset-0 bg-gradient-to-r from-purple-400/30 via-cyan-400/30 to-blue-400/30 blur-2xl"></span>
             </span>
           </h2>
           <p className="text-white/70 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
-            Dedicated SEO Engineer specializing in driving organic traffic and improving
-            search engine rankings through data-driven strategies and technical excellence.
+            I find what is holding a website back, fix it in order of impact, and report
+            honestly on what moves, for Google and for AI answers.
           </p>
         </motion.div>
 
@@ -192,22 +192,22 @@ export default function About() {
                 </div>
                 <div className="space-y-4 text-white/80 leading-relaxed">
                   <p>
-                    I&apos;m an SEO Engineer with 2.6 years of experience helping 28+ clients grow organic traffic and visibility across 30+ websites. I pair technical SEO and on-page optimization with <b>AEO, GEO, AIO and SXO</b>, so brands rank on Google and also get cited in AI answers from ChatGPT, Gemini and Google AI Overviews.
+                    I&apos;m an SEO engineer with 2.6 years of experience across 30+ websites and 28+ clients. I pair technical SEO and on-page optimization with <b>AEO, GEO, AIO and SXO</b>, so brands rank on Google and are also cited in answers from ChatGPT, Gemini and Google AI Overviews.
                   </p>
                   <p>
                     My work starts with data. I use Google Search Console, GA4, SEMrush, Ahrefs and Screaming Frog to find what is holding a site back, then fix it in order of impact: crawlability and speed, structured data, intent-matched content and trusted links.
                   </p>
                   <p>
-                    I also build <b>AI-assisted workflows</b> with Claude Code and automation to speed up audits, SERP analysis and reporting, and I keep up with algorithm updates and AI search changes. Every strategy is white-hat and tied to measurable business results.
+                    I also build <b>AI-assisted workflows</b> with Claude Code and automation to speed up audits, SERP analysis and reporting, and I stay current with algorithm updates and changes in AI search. Every strategy is white-hat and tied to results you can measure.
                   </p>
                   <p>
-                    I&apos;ve worked with clients in Australia and the USA across very different industries, including <b>NDIS and disability services</b>, managed IT and cybersecurity, B2B lead generation, online pharmacy eCommerce and architectural hardware. That range has taught me that good SEO starts with understanding the customer, their search intent and how they decide, not with a template.
+                    I&apos;ve worked with clients in Australia and the USA across very different industries, including <b>NDIS and disability services</b>, managed IT and cybersecurity, B2B lead generation, online pharmacy eCommerce and architectural hardware. That range taught me that good SEO starts with the customer: what they search for and how they decide, not a template.
                   </p>
                   <p>
                     I keep learning alongside client work, with certifications from <b>HubSpot Academy</b>, <b>BrandVeda</b> (SEO, PPC and Social Media Marketing) and <b>Anthropic</b> (AI Fluency, Claude and Claude Code).
                   </p>
                   <p>
-                    Outside client work I build practical tools, such as Project Matrix (a Google Sheets business dashboard), an attendance app and an AI sales-email agent, and I run <b>AI UNLOCKED</b>, a Hinglish series that explains AI in simple words. I enjoy turning ideas into working systems, and that shapes how I approach every SEO problem: find the cause, test a fix, measure the result.
+                    Outside client work I build practical tools, such as Project Matrix (a Google Sheets business dashboard), an attendance app and an AI sales-email agent, and I run <b>AI UNLOCKED</b>, a Hinglish series that explains AI in simple words. I like turning ideas into working systems, and it shapes how I approach SEO: find the cause, test a fix, measure the result.
                   </p>
                 </div>
               </div>
@@ -308,7 +308,7 @@ export default function About() {
 
           <div className="relative z-10">
             <h3 className="text-2xl md:text-3xl font-bold text-white mb-8 text-center">
-              Technologies I Work With
+              Tools I Work With
             </h3>
             <TechCarousel />
           </div>

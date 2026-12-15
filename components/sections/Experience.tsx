@@ -133,8 +133,7 @@ export default function Experience() {
             </span>
           </h2>
           <p className="text-white/70 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
-            A timeline of my professional experience, key projects, and
-            achievements in the tech industry.
+            My roles in SEO and digital marketing, and the work I did in each.
           </p>
         </motion.div>
 
