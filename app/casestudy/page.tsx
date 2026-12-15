@@ -42,7 +42,7 @@ export default function CaseStudiesPage() {
                 <div className="label-mono opacity-70 leading-relaxed">
                   {c.sector}
                   <br />
-                  {c.region} · {c.period}
+                  {[c.region, c.period].filter(Boolean).join(" · ")}
                 </div>
                 <span className="label-mono pt-2" style={{ color: "var(--maroon)" }}>
                   Read →

@@ -15,6 +15,8 @@ export type CaseStudy = {
   summary: string;
   problem: string;
   groups: WorkGroup[];
+  /** true = a scope overview: the type of work done for this kind of site, with no client-specific changes or results */
+  overview?: boolean;
   honestNote: string;
   cardHighlights: string[];
 };
@@ -319,6 +321,196 @@ export const caseStudies: CaseStudy[] = [
       "Title, meta and heading rewrites live",
       "Monitoring caught a heading regression",
     ],
+  },
+  {
+    slug: "managed-it-cybersecurity-massachusetts",
+    title: "Managed IT and cybersecurity provider, Massachusetts",
+    sector: "Managed IT and cybersecurity",
+    region: "Massachusetts, USA",
+    period: "",
+    overview: true,
+    summary:
+      "An overview of the SEO scope for a managed IT and cybersecurity site: a sound technical base, clear service pages, local and trust signals, and content that AI assistants can quote.",
+    problem:
+      "Managed IT buyers compare several providers before they call, and they look for proof: clear service pages, security credentials, local presence and plain answers about what is included. Sites in this space often spread several services across thin pages and give search engines little to understand them by.",
+    groups: [
+      {
+        title: "Technical foundation",
+        items: [
+          done("Crawlability, indexing, site speed and Core Web Vitals review."),
+          done("Structured data (JSON-LD) and consistent brand signals so search engines and AI know who the business is."),
+        ],
+      },
+      {
+        title: "Service and local pages",
+        items: [
+          done("Keyword research and search intent mapping for each core service, such as managed IT, cybersecurity and cloud support."),
+          done("Titles, headings, content and internal links matched to what buyers actually search for."),
+        ],
+      },
+      {
+        title: "Trust and AI visibility",
+        items: [
+          done("Answer-first content and FAQ blocks for the questions buyers ask before choosing a provider."),
+          done("Competitor analysis and white-hat citations and mentions to build authority."),
+        ],
+      },
+    ],
+    honestNote:
+      "This is an overview of the type of work, not a list of specific changes or results for one site. Details of what was done and when are available on a call.",
+    cardHighlights: ["Scope: technical and on-page SEO", "Service pages, schema and AI search"],
+  },
+  {
+    slug: "b2b-lead-generation-global",
+    title: "B2B lead generation company, global",
+    sector: "B2B lead generation",
+    region: "Global",
+    period: "",
+    overview: true,
+    summary:
+      "An overview of the SEO scope for a B2B lead generation site: pages built around buyer intent, a clean technical base, and content that earns trust with decision makers.",
+    problem:
+      "B2B buyers research for a long time and often ask AI assistants before they ever visit a site. Lead generation sites need pages that match each stage of that research, and they need to be easy for both search engines and AI to understand and cite.",
+    groups: [
+      {
+        title: "Technical foundation",
+        items: [
+          done("Crawlability, indexing, speed and mobile review."),
+          done("Structured data and entity signals so the brand is clearly defined."),
+        ],
+      },
+      {
+        title: "Intent and content",
+        items: [
+          done("Keyword research, search intent mapping and competitor analysis across the services and industries the company serves."),
+          done("On-page optimisation of service pages, plus content briefs for supporting articles."),
+        ],
+      },
+      {
+        title: "AI search and authority",
+        items: [
+          done("AEO and GEO structure: direct answers, clear headings and FAQ blocks that are easy to quote."),
+          done("White-hat link building and brand mentions to build trust with buyers."),
+        ],
+      },
+    ],
+    honestNote:
+      "This is an overview of the type of work, not a list of specific changes or results for one site. Details of what was done and when are available on a call.",
+    cardHighlights: ["Scope: intent-led keyword and content work", "Technical base and AI search structure"],
+  },
+  {
+    slug: "online-pharmacy-ecommerce-usa",
+    title: "Online pharmacy eCommerce store, USA",
+    sector: "Online pharmacy and eCommerce",
+    region: "USA",
+    period: "",
+    overview: true,
+    summary:
+      "An overview of the SEO scope for an online pharmacy store: product and category pages that search engines can read, accurate information, and trust signals that matter in a regulated category.",
+    problem:
+      "Online pharmacy shoppers want clear, accurate product information and reasons to trust the store. Large catalogues also create technical work: duplicate pages, thin product text and category structure that is hard for search engines to follow.",
+    groups: [
+      {
+        title: "Catalogue and technical",
+        items: [
+          done("Crawlability, indexing and speed review across product and category pages."),
+          done("Product and breadcrumb structured data, and a review of category structure and internal links."),
+        ],
+      },
+      {
+        title: "Product and category content",
+        items: [
+          done("Keyword research and search intent mapping for categories and products."),
+          done("Titles, meta descriptions and on-page content written around what shoppers search for, with accurate, non-misleading wording."),
+        ],
+      },
+      {
+        title: "Trust and AI visibility",
+        items: [
+          done("E-E-A-T signals: clear policies, contact details and sourced information."),
+          done("FAQ blocks and answer-first content for common buyer questions."),
+        ],
+      },
+    ],
+    honestNote:
+      "This is an overview of the type of work, not a list of specific changes or results for one site. Details of what was done and when are available on a call.",
+    cardHighlights: ["Scope: catalogue and technical SEO", "Product schema, trust and AI search"],
+  },
+  {
+    slug: "architectural-hardware-railings-manufacturing",
+    title: "Architectural hardware and railings manufacturer",
+    sector: "Architectural hardware and railings",
+    region: "Manufacturing",
+    period: "",
+    overview: true,
+    summary:
+      "An overview of the SEO scope for a manufacturer of architectural hardware and railings: clear product and category pages, specification-led content, and structure that both buyers and search engines can follow.",
+    problem:
+      "Buyers of architectural hardware search by product type, material, finish and specification, and often compare several suppliers at once. Manufacturer sites need clean category structure and detailed, well-organised product pages to be found for those searches.",
+    groups: [
+      {
+        title: "Technical foundation",
+        items: [
+          done("Crawlability, indexing, image and page speed review for a product-heavy site."),
+          done("Product structured data and a review of category hierarchy and internal links."),
+        ],
+      },
+      {
+        title: "Product and category pages",
+        items: [
+          done("Keyword research across product types, materials and applications."),
+          done("Titles, headings and on-page content built around the specifications buyers search for."),
+        ],
+      },
+      {
+        title: "Content and authority",
+        items: [
+          done("Content briefs for guides and comparison pages that answer buyer questions."),
+          done("White-hat link building and brand mentions in relevant trade and building sources."),
+        ],
+      },
+    ],
+    honestNote:
+      "This is an overview of the type of work, not a list of specific changes or results for one site. Details of what was done and when are available on a call.",
+    cardHighlights: ["Scope: product and category SEO", "Spec-led content and product schema"],
+  },
+  {
+    slug: "ndis-housing-support-perth",
+    title: "NDIS housing and support provider, Perth",
+    sector: "NDIS housing and support",
+    region: "Perth, WA",
+    period: "",
+    overview: true,
+    summary:
+      "An overview of the SEO scope for an NDIS housing and support provider: clear service and local pages, accurate NDIS information, and content that answers what participants and families ask.",
+    problem:
+      "Participants and families search carefully and want clear, accurate answers about what a provider offers and where. Providers in this space need local relevance, plain-language service pages and NDIS information that can be checked against official sources.",
+    groups: [
+      {
+        title: "Technical and local",
+        items: [
+          done("Crawlability, indexing, speed and mobile review."),
+          done("Local business structured data and consistent name, address and service details across the site."),
+        ],
+      },
+      {
+        title: "Service pages and content",
+        items: [
+          done("Keyword research and search intent mapping for housing and support services in Perth and Western Australia."),
+          done("Titles, headings and content written in plain language around what participants search for."),
+        ],
+      },
+      {
+        title: "Accuracy and AI visibility",
+        items: [
+          done("NDIS statements checked against ndis.gov.au, with anything unverified marked for review."),
+          done("FAQ blocks and answer-first content so assistants can quote the provider accurately."),
+        ],
+      },
+    ],
+    honestNote:
+      "This is an overview of the type of work, not a list of specific changes or results for one site. Details of what was done and when are available on a call.",
+    cardHighlights: ["Scope: local and service-page SEO", "NDIS-accurate content and FAQ schema"],
   },
 ];
 

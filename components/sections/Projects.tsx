@@ -6,13 +6,13 @@ import { ExternalLink, Globe, Bot, BookOpen, Download } from "lucide-react";
 import { caseStudies } from "@/lib/caseStudies";
 
 const websites: { name: string; favicon: string; tileBg?: string; url: string; industry: string; region: string; caseSlug?: string }[] = [
-  { name: "SG Computers", favicon: "/favicons/sgcomputers.png", url: "https://www.sgcomputers.com/", industry: "Managed IT & Cybersecurity", region: "Massachusetts, USA" },
-  { name: "aMarketForce", favicon: "/favicons/amarketforce.png", url: "https://www.amarketforce.com/", industry: "B2B Lead Generation", region: "Global" },
-  { name: "InsulinHub", favicon: "/favicons/insulinhub.png", url: "https://insulinhub.com/", industry: "Online Pharmacy / eCommerce", region: "USA" },
-  { name: "Zolon Hardware", favicon: "/favicons/zolon.png", url: "https://zolonhardware.com/", industry: "Architectural Hardware & Railings", region: "Manufacturing" },
+  { name: "SG Computers", favicon: "/favicons/sgcomputers.png", url: "https://www.sgcomputers.com/", industry: "Managed IT & Cybersecurity", region: "Massachusetts, USA", caseSlug: "managed-it-cybersecurity-massachusetts" },
+  { name: "aMarketForce", favicon: "/favicons/amarketforce.png", url: "https://www.amarketforce.com/", industry: "B2B Lead Generation", region: "Global", caseSlug: "b2b-lead-generation-global" },
+  { name: "InsulinHub", favicon: "/favicons/insulinhub.png", url: "https://insulinhub.com/", industry: "Online Pharmacy / eCommerce", region: "USA", caseSlug: "online-pharmacy-ecommerce-usa" },
+  { name: "Zolon Hardware", favicon: "/favicons/zolon.png", url: "https://zolonhardware.com/", industry: "Architectural Hardware & Railings", region: "Manufacturing", caseSlug: "architectural-hardware-railings-manufacturing" },
   { name: "Synergy West", favicon: "/favicons/synergywest.png", url: "https://synergywest.com.au/", industry: "NDIS Plan Management", region: "Albany, WA", caseSlug: "ndis-plan-management-albany-wa" },
   { name: "Access Foundation", favicon: "/favicons/accessfoundation.png", url: "https://www.accessfoundation.com.au/", industry: "NDIS Disability Services", region: "Perth, WA", caseSlug: "ndis-disability-services-perth" },
-  { name: "Admire Care", favicon: "/favicons/admirecare.ico", url: "https://www.admirecare.net.au/", industry: "NDIS Housing & Support", region: "Perth, WA" },
+  { name: "Admire Care", favicon: "/favicons/admirecare.ico", url: "https://www.admirecare.net.au/", industry: "NDIS Housing & Support", region: "Perth, WA", caseSlug: "ndis-housing-support-perth" },
   { name: "AF Therapy Services", favicon: "/favicons/aftherapy.ico", url: "https://www.aftherapyservices.com.au/", industry: "NDIS Allied Health & Therapy", region: "Perth, WA", caseSlug: "ndis-allied-health-perth" },
   { name: "A13 Community Care", favicon: "/favicons/a13.png", url: "https://www.a13communitycare.com.au/", industry: "NDIS Support Coordination", region: "Perth, WA", caseSlug: "ndis-support-coordination-perth" },
   { name: "SDA Homes WA", favicon: "/favicons/sdahomes.webp", url: "https://sdahomeswa.com.au/", industry: "Specialist Disability Accommodation", region: "Perth, WA", caseSlug: "specialist-disability-accommodation-perth" },
@@ -130,7 +130,7 @@ export default function Projects() {
                       href={`/casestudy/${cs.slug}`}
                       className="mt-5 inline-block label-mono underline underline-offset-4 text-purple-300"
                     >
-                      Read case study →
+                      {cs.overview ? "Read overview" : "Read case study"} →
                     </Link>
                   </>
                 );
