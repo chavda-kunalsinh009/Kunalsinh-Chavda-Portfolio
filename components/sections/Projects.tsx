@@ -109,28 +109,23 @@ export default function Projects() {
         </h3>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 mb-16">
           {websites.map((site, i) => (
-            <motion.a
+            // Client names, logos and URLs are intentionally not shown (kept in the data above for reference only).
+            <motion.div
               key={site.url}
-              href={site.url}
-              target="_blank"
-              rel="noopener noreferrer"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.2, delay: (i % 3) * 0.05 }}
-              className="group bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-5 hover:bg-white/10 hover:border-white/30 transition-all duration-200"
+              className="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-5"
             >
               <div className="flex items-center gap-3">
-                <FaviconTile src={site.favicon} name={site.name} bg={site.tileBg} />
-                <h4 className="text-lg font-bold text-white flex-1">{site.name}</h4>
-                <ExternalLink className="w-4 h-4 text-white/50 group-hover:text-white shrink-0" />
+                <span className="shrink-0 w-10 h-10 rounded-lg bg-blue-500/10 border border-white/10 flex items-center justify-center">
+                  <Globe className="w-5 h-5 text-blue-400" />
+                </span>
+                <h4 className="text-lg font-bold text-white flex-1">{site.industry}</h4>
               </div>
-              <p className="text-white/80 text-sm mt-2">{site.industry}</p>
-              <p className="text-purple-300 text-xs mt-1">{site.region}</p>
-              <p className="text-white/50 text-xs mt-3">
-                {site.url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}
-              </p>
-            </motion.a>
+              <p className="text-purple-300 text-sm mt-3">{site.region}</p>
+            </motion.div>
           ))}
         </div>
 
