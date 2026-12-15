@@ -31,6 +31,16 @@ import {
   Triangle,
   Clapperboard,
   Binary,
+  Tags,
+  Radar,
+  Eye,
+  MapPin,
+  Flame,
+  ListChecks,
+  Telescope,
+  SpellCheck,
+  MessageSquareText,
+  ScanSearch,
 } from "lucide-react";
 import { SiSemrush, SiGoogle, SiGoogleanalytics, SiLighthouse, SiOpenai, SiGooglegemini, SiAnthropic } from "react-icons/si";
 import { FaLink, FaCode } from "react-icons/fa6";
@@ -45,6 +55,10 @@ const techCategories = [
       { name: "Google Search Console", logo: "/favicons/gsc.png", description: "Tracking queries, indexing and page experience, then fixing coverage errors and low-CTR pages directly from the data." },
       { name: "Google Analytics 4", logo: "/favicons/ga4.svg", description: "Reading organic traffic, engagement and conversion paths to see which pages and keywords actually drive results." },
       { name: "Screaming Frog", logo: "/favicons/screamingfrog.ico", description: "Crawling whole sites to catch broken links, redirect chains, duplicate content, missing tags and indexability issues." },
+      { name: "SE Ranking", icon: TrendingUp, description: "Rank tracking, site audits and competitor monitoring in one dashboard." },
+      { name: "Majestic", icon: Link2, description: "Link intelligence such as Trust Flow and Citation Flow to judge backlink quality." },
+      { name: "Sitebulb", icon: ScanSearch, description: "Visual technical audits with prioritised hints for crawl, internal link and indexability issues." },
+      { name: "Mangools (KWFinder)", icon: Search, description: "Easy-to-read keyword difficulty and SERP analysis for long-tail research." },
     ],
   },
   {
@@ -55,6 +69,11 @@ const techCategories = [
       { name: "Core Web Vitals", icon: Gauge, description: "Improving LCP, INP and CLS through image, script and layout fixes using PageSpeed Insights and GTmetrix." },
       { name: "Mobile-First Indexing", icon: Smartphone, description: "Making sure mobile pages carry the same content, links and speed as desktop, since Google indexes the mobile version." },
       { name: "Canonical Tags", icon: Link2, description: "Setting the right canonical URLs to stop duplicate content and consolidate ranking signals on the preferred page." },
+      { name: "Google Rich Results Test", icon: ListChecks, description: "Checking that structured data is valid and eligible for rich results." },
+      { name: "Schema.org Validator", icon: Braces, description: "Validating JSON-LD against the Schema.org vocabulary before publishing." },
+      { name: "GTmetrix", icon: Gauge, description: "Waterfall and performance reports to trace what slows a page down." },
+      { name: "Lighthouse", icon: Gauge, description: "Lab audits for performance, accessibility and SEO basics in Chrome DevTools." },
+      { name: "XML Sitemaps & Robots.txt", icon: Network, description: "Keeping crawl paths clean so search engines find the pages that matter." },
     ],
   },
   {
@@ -65,6 +84,14 @@ const techCategories = [
       { name: "Content Optimization", icon: PenLine, description: "Refining existing pages with better structure, entities, internal links and answer-ready sections to lift rankings and citations." },
       { name: "Yoast SEO", logo: "/favicons/yoast.ico", description: "Managing titles, meta descriptions, sitemaps and on-page checks on WordPress sites with Yoast." },
       { name: "Link Building", icon: LinkIcon, description: "White-hat outreach, citations and brand mentions that build authority without risky shortcuts." },
+      { name: "Rank Math", icon: PenLine, description: "WordPress SEO plugin for titles, schema, redirects and sitemaps." },
+      { name: "Surfer SEO", icon: PenLine, description: "Content editor that compares a draft with top-ranking pages for topics and structure." },
+      { name: "Clearscope", icon: PenLine, description: "Content grading around the terms and questions that top results cover." },
+      { name: "Frase", icon: PenLine, description: "Research and briefs built from live search results and People Also Ask questions." },
+      { name: "NeuronWriter", icon: PenLine, description: "NLP-based content suggestions and competitor term analysis." },
+      { name: "AlsoAsked", icon: MessageSquareText, description: "Mapping People Also Ask questions to build answer-ready sections." },
+      { name: "AnswerThePublic", icon: MessageSquareText, description: "Finding the questions people type around a topic." },
+      { name: "Grammarly", icon: SpellCheck, description: "Proofreading and tone checks before content goes to review." },
     ],
   },
   {
@@ -75,9 +102,25 @@ const techCategories = [
       { name: "Rank Tracker", icon: TrendingUp, description: "Monitoring keyword positions and visibility over time to measure the impact of every change." },
       { name: "Conversion Optimization", icon: MousePointerClick, description: "Improving page layouts, calls to action and trust signals so organic visitors turn into enquiries." },
       { name: "Reporting & Dashboards", icon: LayoutDashboard, description: "Building clear monthly reports and dashboards that show clients traffic, rankings and results in plain language." },
+      { name: "Hotjar", icon: Flame, description: "Heatmaps, recordings and feedback polls to find conversion blockers." },
     ],
   },
-
+  {
+    title: "AI Visibility & AEO / GEO Tools",
+    icon: Telescope,
+    technologies: [
+      { name: "Google AI Overviews", icon: Sparkles, description: "Checking when and how Google's AI summaries cite or skip a page." },
+      { name: "Google AI Mode", icon: Sparkles, description: "Testing conversational Google search answers for the questions buyers ask." },
+      { name: "Semrush AI Visibility Toolkit", icon: Radar, description: "Tracking brand mentions and share of voice across AI search platforms." },
+      { name: "Ahrefs Brand Radar", icon: Radar, description: "Monitoring brand and competitor mentions in AI answers and search." },
+      { name: "Profound", icon: Eye, description: "AI answer engine visibility tracking for brands across major assistants." },
+      { name: "Otterly.AI", icon: Eye, description: "Monitoring brand and link citations in ChatGPT, Perplexity and Google AI." },
+      { name: "Peec AI", icon: Eye, description: "Tracking prompts, brand mentions and sources across AI platforms." },
+      { name: "AthenaHQ", icon: Eye, description: "Generative engine optimization platform for tracking and improving AI citations." },
+      { name: "llms.txt & AI crawler access", icon: FileCode2, description: "Checking robots.txt and llms.txt so AI crawlers can reach the right pages." },
+      { name: "Manual prompt testing", icon: MessageSquareText, description: "A weekly set of real buyer questions tested across assistants and logged by hand." },
+    ],
+  },
   {
     title: "Technical Knowledge",
     icon: Code2,
@@ -171,6 +214,14 @@ const featuredTech = [
     description: "Bing Indexing & Search Data",
     color: "from-cyan-500 to-blue-500",
   },
+  { name: "Moz Pro", icon: Gauge, description: "Authority & Rank Tracking", color: "from-blue-500 to-cyan-500" },
+  { name: "Ubersuggest", favicon: "/favicons/ubersuggest.png", icon: Search, description: "Keyword Ideas & Audits", color: "from-orange-500 to-amber-500" },
+  { name: "Looker Studio", icon: LayoutDashboard, description: "SEO Reporting Dashboards", color: "from-blue-500 to-cyan-500" },
+  { name: "Google Tag Manager", icon: Tags, description: "Tracking & Tag Setup", color: "from-blue-500 to-cyan-500" },
+  { name: "Microsoft Clarity", favicon: "/favicons/clarity.png", icon: Flame, description: "Heatmaps & Recordings", color: "from-blue-500 to-cyan-500" },
+  { name: "Google Business Profile", favicon: "/favicons/gmb.png", icon: MapPin, description: "Local SEO Listings", color: "from-blue-500 to-cyan-500" },
+  { name: "Google Trends", icon: TrendingUp, description: "Search Demand Trends", color: "from-blue-500 to-cyan-500" },
+  { name: "Google Keyword Planner", icon: Search, description: "Keyword Volume Ideas", color: "from-green-500 to-emerald-500" },
 ];
 
 const aiTools = [
@@ -243,6 +294,8 @@ const aiTools = [
     description: "Code-driven video creation for short explainer content",
     color: "from-blue-400 to-purple-500",
   },
+  { name: "Perplexity", icon: Search, description: "Cited AI answers and AI search checks", color: "from-cyan-500 to-blue-600" },
+  { name: "Microsoft Copilot", icon: Bot, description: "Bing-powered AI answers and research", color: "from-blue-500 to-purple-500" },
 ];
 
 export default function Technology() {
@@ -311,7 +364,7 @@ export default function Technology() {
             </span>
           </h2>
           <p className="text-white/70 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
-            The SEO, analytics, AI and development tools I use day to day to audit
+            The SEO, analytics, AI-search and development tools I work with to audit
             sites, ship fixes and report results.
           </p>
         </motion.div>
