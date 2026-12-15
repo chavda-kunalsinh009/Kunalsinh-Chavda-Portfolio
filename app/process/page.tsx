@@ -25,7 +25,7 @@ export default function ProcessPage() {
               key={s.n}
               className="grid md:grid-cols-[4rem_1fr] gap-4 md:gap-8 py-10 border-b border-[color:var(--line)]"
             >
-              <span className="label-mono opacity-60 pt-2">{s.n}</span>
+              <span className="label-mono pt-2" style={{ color: "var(--maroon)" }}>{s.n}</span>
               <div>
                 <h3 className="text-3xl md:text-4xl">{s.title}</h3>
                 <p className="mt-3 text-lg leading-relaxed opacity-85 max-w-2xl">{s.body}</p>

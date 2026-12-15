@@ -29,7 +29,7 @@ const socialLinks = [
 export default function Footer() {
   const year = new Date().getFullYear();
   return (
-    <footer className="mt-24 border-t border-[color:var(--line)]">
+    <footer className="mt-24 ed-band">
       <div className="ed-container py-14 grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <p className="font-serif-display text-3xl leading-tight max-w-sm">
@@ -38,7 +38,7 @@ export default function Footer() {
           <p className="mt-4 text-sm opacity-70 max-w-sm">
             SEO Engineer based in Ahmedabad, India, working with teams in Australia, the USA and beyond.
           </p>
-          <Link href="/contact" className="ed-btn mt-6">
+          <Link href="/contact" className="ed-btn-light mt-6">
             Start a conversation
           </Link>
         </div>
@@ -82,7 +82,7 @@ export default function Footer() {
           </ul>
         </div>
       </div>
-      <div className="border-t border-[color:var(--line)]">
+      <div className="border-t border-[rgba(244,240,232,0.22)]">
         <div className="ed-container py-5 flex flex-wrap justify-between gap-2 label-mono opacity-60">
           <span>&copy; {year} Kunalsinh Chavda</span>
           <span>SEO · AEO · GEO</span>

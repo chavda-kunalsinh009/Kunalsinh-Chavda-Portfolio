@@ -25,7 +25,10 @@ export default function Header() {
         <Link
           href="/"
           className="font-serif-display text-xl tracking-tight text-[color:var(--ink)]"
-          onClick={() => setOpen(false)}
+          onClick={() => {
+            setOpen(false);
+            if (pathname === "/") window.scrollTo({ top: 0, behavior: "smooth" });
+          }}
         >
           Kunalsinh Chavda
         </Link>

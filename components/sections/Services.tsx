@@ -32,7 +32,7 @@ export default function Services() {
         <ul className="divide-y divide-[color:var(--line)] border-y border-[color:var(--line)]">
           {services.map((s) => (
             <li key={s.n} className="py-6 grid grid-cols-[3rem_1fr] gap-4">
-              <span className="label-mono opacity-60 pt-2">{s.n}</span>
+              <span className="label-mono pt-2" style={{ color: "var(--maroon)" }}>{s.n}</span>
               <div>
                 <h3 className="text-2xl md:text-3xl">{s.title}</h3>
                 <p className="mt-2 opacity-80 leading-relaxed max-w-2xl">{s.body}</p>

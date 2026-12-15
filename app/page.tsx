@@ -10,6 +10,7 @@ import Certifications from "@/components/sections/Certifications";
 import Technology from "@/components/sections/Technology";
 import Faq from "@/components/sections/Faq";
 import Contact from "@/components/sections/Contact";
+import StatsBand from "@/components/sections/StatsBand";
 import Ticker from "@/components/sections/Ticker";
 import CtaBand from "@/components/sections/CtaBand";
 import AiReadiness from "@/components/sections/AiReadiness";
@@ -25,6 +26,7 @@ export default function Home() {
     <main className="min-h-screen">
       <Header />
       <Hero />
+      <StatsBand />
       <Ticker />
       <Services />
       <Rule />

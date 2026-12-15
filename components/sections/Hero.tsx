@@ -1,12 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
 
-const stats = [
-  { n: "30+", l: "Websites optimized" },
-  { n: "28+", l: "Clients served" },
-  { n: "2.6", l: "Years of experience" },
-];
-
 export default function Hero() {
   return (
     <section id="home" className="ed-container pt-10 md:pt-16 pb-6">
@@ -62,14 +56,6 @@ export default function Hero() {
         </div>
       </div>
 
-      <dl className="mt-12 grid grid-cols-3 border-t border-[color:var(--line)]">
-        {stats.map((s) => (
-          <div key={s.l} className="py-6 pr-4 border-r border-[color:var(--line)] last:border-r-0 pl-4 first:pl-0">
-            <dt className="order-2 label-mono opacity-65 mt-1">{s.l}</dt>
-            <dd className="font-serif-display text-4xl md:text-5xl">{s.n}</dd>
-          </div>
-        ))}
-      </dl>
     </section>
   );
 }

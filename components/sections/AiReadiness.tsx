@@ -57,7 +57,12 @@ export default function AiReadiness() {
             ))}
           </div>
 
-          <div className="mt-6 p-5 md:p-6 rounded-lg border border-[color:var(--line)] bg-[color:var(--paper)]" aria-live="polite">
+          <div
+            className={`mt-6 p-5 md:p-6 rounded-lg border transition-colors ${
+              score > 0 ? "ed-band border-transparent" : "border-[color:var(--line)] bg-[color:var(--paper)]"
+            }`}
+            aria-live="polite"
+          >
             <p className="label-mono opacity-70">Your result</p>
             <p className="mt-2 font-serif-display text-4xl md:text-5xl">
               {score} <span className="text-2xl opacity-60">of {questions.length}</span>
@@ -67,7 +72,7 @@ export default function AiReadiness() {
               href={whatsappLink(message)}
               target="_blank"
               rel="noopener noreferrer"
-              className="ed-btn mt-5"
+              className={`${score > 0 ? "ed-btn-light" : "ed-btn"} mt-5`}
             >
               Talk through your result
             </a>
