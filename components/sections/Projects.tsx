@@ -1,17 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Image from "next/image";
 import { ExternalLink, Globe, Bot, BookOpen, Download } from "lucide-react";
-
-const FaviconTile = ({ src, name, bg }: { src: string; name: string; bg?: string }) => (
-  <span
-    className="shrink-0 w-10 h-10 rounded-lg bg-white border border-white/20 flex items-center justify-center p-1.5 overflow-hidden"
-    style={bg ? { backgroundColor: bg } : undefined}
-  >
-    <Image src={src} alt={`${name} favicon`} width={32} height={32} className="w-full h-full object-contain" />
-  </span>
-);
 
 const websites: { name: string; favicon: string; tileBg?: string; url: string; industry: string; region: string }[] = [
   { name: "SG Computers", favicon: "/favicons/sgcomputers.png", url: "https://www.sgcomputers.com/", industry: "Managed IT & Cybersecurity", region: "Massachusetts, USA" },
@@ -30,41 +20,37 @@ const websites: { name: string; favicon: string; tileBg?: string; url: string; i
 
 type AiProject = {
   name: string;
-  favicon?: string;
-  url?: string;
   description: string;
   tags: string[];
 };
 
 const aiProjects: AiProject[] = [
   {
-    name: "Project Matrix",
-    favicon: "/favicons/projectmatrix.png",
-    url: "https://project-matrix-seven.vercel.app/",
+    name: "Project Management Dashboard",
     description:
       "Business and project management dashboard. Google Sheets as the database, Apps Script as the backend and a Vercel front end, with an admin panel.",
     tags: ["Google Sheets", "Apps Script", "Vercel"],
   },
   {
-    name: "Attendance System",
+    name: "Employee Attendance App",
     description:
       "Employee attendance app with PIN and GPS-radius check-in, late and half-day rules, an admin dashboard, leave management and monthly CSV reports.",
     tags: ["Apps Script", "Google Sheets", "GPS"],
   },
   {
-    name: "Harvey - AI Sales Agent",
+    name: "AI Sales Agent",
     description:
       "Cold-email sales agent set up for outbound: ICP research, personalised drafts powered by Claude, email verification and a human approval step before sending.",
     tags: ["Python", "Claude", "Automation"],
   },
   {
-    name: "AI Visibility Skill Chain",
+    name: "AI Visibility Toolkit",
     description:
       "Claude Code skills that find AI-search visibility gaps, score opportunities, write briefs and answer blocks, and produce weekly AI-visibility digests.",
     tags: ["AEO", "GEO", "Claude Code"],
   },
   {
-    name: "AI UNLOCKED",
+    name: "AI Explainer Video Series",
     description:
       "Hinglish explainer Shorts and Reels series on AI, produced with an automated pipeline: scripts, voice-over, animated visuals and captions.",
     tags: ["YouTube", "Instagram", "HyperFrames"],
@@ -135,20 +121,16 @@ export default function Projects() {
         </h3>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
           {aiProjects.map((p, i) => {
-            const cardClass =
-              "block bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-6 hover:bg-white/10 hover:border-white/30 transition-all duration-200";
-            const anim = {
-              initial: { opacity: 0, y: 30 },
-              whileInView: { opacity: 1, y: 0 },
-              viewport: { once: true },
-              transition: { duration: 0.2, delay: (i % 3) * 0.05 },
-            };
-            const body = (
-              <>
-                <div className="flex items-center gap-3 mb-2">
-                  {p.favicon && <FaviconTile src={p.favicon} name={p.name} />}
-                  <h4 className="text-lg font-bold text-white">{p.name}</h4>
-                </div>
+            return (
+              <motion.div
+                key={p.name}
+                className="block bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-6"
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.2, delay: (i % 3) * 0.05 }}
+              >
+                <h4 className="text-lg font-bold text-white mb-2">{p.name}</h4>
                 <p className="text-white/70 text-sm leading-relaxed mb-4">{p.description}</p>
                 <div className="flex flex-wrap gap-2">
                   {p.tags.map((t) => (
@@ -160,22 +142,6 @@ export default function Projects() {
                     </span>
                   ))}
                 </div>
-              </>
-            );
-            return p.url ? (
-              <motion.a
-                key={p.name}
-                href={p.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={cardClass}
-                {...anim}
-              >
-                {body}
-              </motion.a>
-            ) : (
-              <motion.div key={p.name} className={cardClass} {...anim}>
-                {body}
               </motion.div>
             );
           })}
