@@ -1,21 +1,23 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Link from "next/link";
 import { ExternalLink, Globe, Bot, BookOpen, Download } from "lucide-react";
+import { caseStudies } from "@/lib/caseStudies";
 
-const websites: { name: string; favicon: string; tileBg?: string; url: string; industry: string; region: string }[] = [
+const websites: { name: string; favicon: string; tileBg?: string; url: string; industry: string; region: string; caseSlug?: string }[] = [
   { name: "SG Computers", favicon: "/favicons/sgcomputers.png", url: "https://www.sgcomputers.com/", industry: "Managed IT & Cybersecurity", region: "Massachusetts, USA" },
   { name: "aMarketForce", favicon: "/favicons/amarketforce.png", url: "https://www.amarketforce.com/", industry: "B2B Lead Generation", region: "Global" },
   { name: "InsulinHub", favicon: "/favicons/insulinhub.png", url: "https://insulinhub.com/", industry: "Online Pharmacy / eCommerce", region: "USA" },
   { name: "Zolon Hardware", favicon: "/favicons/zolon.png", url: "https://zolonhardware.com/", industry: "Architectural Hardware & Railings", region: "Manufacturing" },
   { name: "Synergy West", favicon: "/favicons/synergywest.png", url: "https://synergywest.com.au/", industry: "NDIS Plan Management", region: "Albany, WA" },
-  { name: "Access Foundation", favicon: "/favicons/accessfoundation.png", url: "https://www.accessfoundation.com.au/", industry: "NDIS Disability Services", region: "Perth, WA" },
+  { name: "Access Foundation", favicon: "/favicons/accessfoundation.png", url: "https://www.accessfoundation.com.au/", industry: "NDIS Disability Services", region: "Perth, WA", caseSlug: "ndis-disability-services-perth" },
   { name: "Admire Care", favicon: "/favicons/admirecare.ico", url: "https://www.admirecare.net.au/", industry: "NDIS Housing & Support", region: "Perth, WA" },
-  { name: "AF Therapy Services", favicon: "/favicons/aftherapy.ico", url: "https://www.aftherapyservices.com.au/", industry: "NDIS Allied Health & Therapy", region: "Perth, WA" },
-  { name: "A13 Community Care", favicon: "/favicons/a13.png", url: "https://www.a13communitycare.com.au/", industry: "NDIS Support Coordination", region: "Perth, WA" },
-  { name: "SDA Homes WA", favicon: "/favicons/sdahomes.webp", url: "https://sdahomeswa.com.au/", industry: "Specialist Disability Accommodation", region: "Perth, WA" },
-  { name: "Distil Management", favicon: "/favicons/distil-icon.png", tileBg: "#1e2950", url: "https://www.distilmanagement.com.au/", industry: "NDIS Plan Management", region: "Western Australia" },
-  { name: "HempCure", favicon: "/favicons/hempcure.png", url: "https://hempcure.com.au/", industry: "Hemp Skincare & eCommerce", region: "Australia" },
+  { name: "AF Therapy Services", favicon: "/favicons/aftherapy.ico", url: "https://www.aftherapyservices.com.au/", industry: "NDIS Allied Health & Therapy", region: "Perth, WA", caseSlug: "ndis-allied-health-perth" },
+  { name: "A13 Community Care", favicon: "/favicons/a13.png", url: "https://www.a13communitycare.com.au/", industry: "NDIS Support Coordination", region: "Perth, WA", caseSlug: "ndis-support-coordination-perth" },
+  { name: "SDA Homes WA", favicon: "/favicons/sdahomes.webp", url: "https://sdahomeswa.com.au/", industry: "Specialist Disability Accommodation", region: "Perth, WA", caseSlug: "specialist-disability-accommodation-perth" },
+  { name: "Distil Management", favicon: "/favicons/distil-icon.png", tileBg: "#1e2950", url: "https://www.distilmanagement.com.au/", industry: "NDIS Plan Management", region: "Western Australia", caseSlug: "ndis-plan-management-western-australia" },
+  { name: "HempCure", favicon: "/favicons/hempcure.png", url: "https://hempcure.com.au/", industry: "Hemp Skincare & eCommerce", region: "Australia", caseSlug: "hemp-skincare-ecommerce-australia" },
 ];
 
 type AiProject = {
@@ -102,7 +104,7 @@ export default function Projects() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.2, delay: (i % 3) * 0.05 }}
-              className="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-5"
+              className="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-5 flex flex-col"
             >
               <div className="flex items-center gap-3">
                 <span className="shrink-0 w-10 h-10 rounded-lg bg-blue-500/10 border border-white/10 flex items-center justify-center">
@@ -111,6 +113,28 @@ export default function Projects() {
                 <h4 className="text-lg font-bold text-white flex-1">{site.industry}</h4>
               </div>
               <p className="text-purple-300 text-sm mt-3">{site.region}</p>
+              {(() => {
+                const cs = caseStudies.find((c) => c.slug === site.caseSlug);
+                if (!cs) return null;
+                return (
+                  <>
+                    <ul className="mt-4 space-y-1.5 text-sm text-white/80">
+                      {cs.cardHighlights.map((h) => (
+                        <li key={h} className="flex gap-2">
+                          <span aria-hidden className="mt-2 block w-1.5 h-1.5 shrink-0 rounded-full bg-purple-400" />
+                          <span>{h}</span>
+                        </li>
+                      ))}
+                    </ul>
+                    <Link
+                      href={`/casestudy/${cs.slug}`}
+                      className="mt-5 inline-block label-mono underline underline-offset-4 text-purple-300"
+                    >
+                      Read case study →
+                    </Link>
+                  </>
+                );
+              })()}
             </motion.div>
           ))}
         </div>

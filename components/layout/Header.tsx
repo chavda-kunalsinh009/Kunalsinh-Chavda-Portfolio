@@ -7,6 +7,7 @@ import { usePathname } from "next/navigation";
 const navItems = [
   { name: "About", href: "/about" },
   { name: "Projects", href: "/projects" },
+  { name: "Case studies", href: "/casestudy" },
   { name: "Process", href: "/process" },
   { name: "Experience", href: "/experience" },
   { name: "Technology", href: "/technology" },
@@ -29,7 +30,7 @@ export default function Header() {
           Kunalsinh Chavda
         </Link>
 
-        <nav aria-label="Primary" className="hidden lg:flex items-center gap-7">
+        <nav aria-label="Primary" className="hidden xl:flex items-center gap-6">
           {navItems.map((item) => {
             const active = pathname === item.href;
             return (
@@ -55,14 +56,14 @@ export default function Header() {
           onClick={() => setOpen((v) => !v)}
           aria-expanded={open}
           aria-label="Toggle menu"
-          className="lg:hidden label-mono border border-[color:var(--line)] rounded px-3 py-1.5"
+          className="xl:hidden label-mono border border-[color:var(--line)] rounded px-3 py-1.5"
         >
           {open ? "Close" : "Menu"}
         </button>
       </div>
 
       {open && (
-        <nav aria-label="Mobile" className="lg:hidden border-t border-[color:var(--line)] bg-[#f4f0e8]">
+        <nav aria-label="Mobile" className="xl:hidden border-t border-[color:var(--line)] bg-[#f4f0e8]">
           <div className="ed-container py-2">
             {navItems.map((item) => (
               <Link

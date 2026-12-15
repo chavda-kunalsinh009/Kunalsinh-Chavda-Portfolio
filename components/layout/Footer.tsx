@@ -4,6 +4,7 @@ import { Linkedin, Mail, Instagram } from "lucide-react";
 const quickLinks = [
   { name: "About", href: "/about" },
   { name: "Projects", href: "/projects" },
+  { name: "Case studies", href: "/casestudy" },
   { name: "Process", href: "/process" },
   { name: "Experience", href: "/experience" },
   { name: "Technology", href: "/technology" },
