@@ -32,7 +32,7 @@ export default function Process({ compact = true }: { compact?: boolean }) {
         {processSteps.map((s) => (
           <li
             key={s.n}
-            className="py-6 md:pr-6 md:border-r border-[color:var(--line)] last:border-r-0 border-b md:border-b-0"
+            className="py-6 md:px-6 lg:first:pl-0 lg:last:pr-0 md:border-r border-[color:var(--line)] last:border-r-0 border-b md:border-b-0"
           >
             <span className="label-mono opacity-60">{s.n}</span>
             <h3 className="mt-2 text-2xl">{s.title}</h3>
