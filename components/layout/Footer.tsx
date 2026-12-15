@@ -1,18 +1,12 @@
-"use client";
-
-import {
-  Linkedin,
-  Mail,
-  Instagram,
-} from "lucide-react";
 import Link from "next/link";
-import Image from "next/image";
+import { Linkedin, Mail, Instagram } from "lucide-react";
 
 const quickLinks = [
-  { name: "Home", href: "/" },
   { name: "About", href: "/about" },
-  { name: "Technology", href: "/technology" },
+  { name: "Projects", href: "/projects" },
+  { name: "Process", href: "/process" },
   { name: "Experience", href: "/experience" },
+  { name: "Technology", href: "/technology" },
   { name: "Contact", href: "/contact" },
   { name: "Resume", href: "/Resume.pdf" },
 ];
@@ -32,120 +26,65 @@ const socialLinks = [
 ];
 
 export default function Footer() {
-  const currentYear = new Date().getFullYear();
-
+  const year = new Date().getFullYear();
   return (
-    <footer className="relative mt-20 overflow-hidden">
-      {/* Professional Background */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black via-gray-950 to-black">
-        {/* Subtle grid pattern */}
-        <div className="absolute inset-0 opacity-10">
-          <div className="absolute inset-0 bg-[linear-gradient(rgba(168,85,247,0.1)_1px,transparent_1px),linear-gradient(90deg,rgba(168,85,247,0.1)_1px,transparent_1px)] bg-[size:40px_40px]"></div>
+    <footer className="mt-24 border-t border-[color:var(--line)]">
+      <div className="ed-container py-14 grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
+        <div>
+          <p className="font-serif-display text-3xl leading-tight max-w-sm">
+            Search that people find. Answers that AI cites.
+          </p>
+          <p className="mt-4 text-sm opacity-70 max-w-sm">
+            SEO Engineer based in Ahmedabad, India, working with teams in Australia, the USA and beyond.
+          </p>
+          <Link href="/contact" className="ed-btn mt-6">
+            Start a conversation
+          </Link>
         </div>
-        {/* Professional gradient overlay */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-gray-950/50 to-transparent"></div>
-        {/* Subtle accent glow */}
-        <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-full max-w-4xl h-96 bg-purple-500/5 rounded-full blur-3xl"></div>
+
+        <div>
+          <p className="label-mono opacity-60 mb-4">Pages</p>
+          <ul className="space-y-2 text-sm">
+            {quickLinks.map((l) => (
+              <li key={l.href}>
+                <Link
+                  href={l.href}
+                  target={l.href.endsWith(".pdf") ? "_blank" : undefined}
+                  rel={l.href.endsWith(".pdf") ? "noopener noreferrer" : undefined}
+                  className="hover:underline underline-offset-4"
+                >
+                  {l.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <p className="label-mono opacity-60 mb-4">Elsewhere</p>
+          <ul className="space-y-2 text-sm">
+            {socialLinks.map((s) => {
+              const Icon = s.icon;
+              return (
+                <li key={s.name}>
+                  <a
+                    href={s.href}
+                    target={s.href.startsWith("http") ? "_blank" : undefined}
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 hover:underline underline-offset-4"
+                  >
+                    <Icon className="w-4 h-4" /> {s.name}
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
       </div>
-
-      {/* Main Footer Container */}
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        {/* Professional Footer Card */}
-        <div className="bg-gradient-to-br from-gray-900/80 via-gray-950/90 to-black/95 backdrop-blur-2xl border border-white/5 rounded-2xl p-8 md:p-12 lg:p-16 shadow-2xl relative overflow-hidden mb-8">
-          {/* Subtle border glow */}
-          <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-purple-500/5 via-transparent to-blue-500/5"></div>
-          {/* Inner border */}
-          <div className="absolute inset-[1px] rounded-2xl border border-white/5"></div>
-
-          <div className="relative z-10">
-            {/* Three Column Layout */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-16">
-              {/* First Column - Brand Highlight */}
-              <div className="text-center md:text-left">
-                {/* Profile Image */}
-                <div className="mb-6 flex justify-center md:justify-start">
-                  <div className="relative w-32 h-32 rounded-full bg-gradient-to-br from-purple-500/30 to-blue-500/30 border-2 border-white/20 backdrop-blur-sm p-0.5 overflow-hidden">
-                    <div className="w-full h-full rounded-full overflow-hidden bg-black">
-                      <Image
-                        src="/icon-512.png"
-                        alt="Kunalsinh Chavda"
-                        width={128}
-                        height={128}
-                        className="w-full h-full object-cover object-top rounded-full"
-                        priority
-                      />
-                    </div>
-                  </div>
-                </div>
-                <h2 className="text-white font-bold text-xl md:text-2xl mb-2 tracking-tight">
-                  Kunalsinh Chavda
-                </h2>
-                <p className="text-white/60 text-sm md:text-base leading-relaxed">
-                  SEO Engineer & Digital Marketing Specialist
-                </p>
-              </div>
-
-              {/* Second Column - Quick Links */}
-              <div>
-                <h3 className="text-white font-semibold text-lg mb-6 tracking-wide">
-                  Quick Links
-                </h3>
-                <ul className="space-y-3">
-                  {quickLinks.map((link) => (
-                    <li key={link.name}>
-                      <Link
-                        href={link.href}
-                        target={link.href.endsWith(".pdf") ? "_blank" : undefined}
-                        rel={link.href.endsWith(".pdf") ? "noopener noreferrer" : undefined}
-                        className="text-white/60 hover:text-white transition-colors duration-200 text-sm group flex items-center gap-2 cursor-pointer font-medium"
-                      >
-                        <span className="group-hover:translate-x-1 transition-transform duration-200 text-purple-400/60 group-hover:text-purple-400">
-                          →
-                        </span>
-                        {link.name}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              {/* Third Column - Social Links */}
-              <div>
-                <h3 className="text-white font-semibold text-lg mb-6 tracking-wide">
-                  Connect
-                </h3>
-
-                {/* Social Icons */}
-                <div className="flex flex-wrap gap-3">
-                  {socialLinks.map((social) => {
-                    const Icon = social.icon;
-                    return (
-                      <Link
-                        key={social.name}
-                        href={social.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="w-10 h-10 rounded-lg bg-white/5 backdrop-blur-sm border border-white/10 flex items-center justify-center text-white/60 hover:text-white hover:border-purple-500/50 hover:bg-purple-500/10 transition-all duration-200 group"
-                        aria-label={social.name}
-                      >
-                        <Icon className="w-5 h-5 group-hover:scale-110 transition-transform" />
-                      </Link>
-                    );
-                  })}
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Bottom Bar - Professional Styling */}
-        <div className="border-t border-white/5 bg-gradient-to-r from-transparent via-white/5 to-transparent py-6 relative z-10">
-          <div className="flex flex-col md:flex-row justify-center items-center gap-4">
-            {/* Copyright */}
-            <div className="text-white/50 text-sm font-medium">
-              © {currentYear} Kunalsinh Chavda. All rights reserved.
-            </div>
-          </div>
+      <div className="border-t border-[color:var(--line)]">
+        <div className="ed-container py-5 flex flex-wrap justify-between gap-2 label-mono opacity-60">
+          <span>&copy; {year} Kunalsinh Chavda</span>
+          <span>SEO · AEO · GEO</span>
         </div>
       </div>
     </footer>

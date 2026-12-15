@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function CertificationsPage() {
   return (
-    <main className="min-h-screen bg-black text-white">
+    <main className="min-h-screen">
       <Header />
       <Certifications />
       <Footer />
