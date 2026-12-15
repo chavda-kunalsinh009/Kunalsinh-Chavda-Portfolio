@@ -13,8 +13,8 @@ export default function Hero() {
       <div className="grid lg:grid-cols-[1.1fr_1fr] gap-6 lg:gap-10 items-end">
         <div>
           <p className="label-mono opacity-70">SEO engineer &amp; AI search specialist</p>
-          <h1 className="mt-5 text-5xl sm:text-6xl lg:text-7xl xl:text-[5.5rem] text-balance">
-            Search that people find. Answers that AI cites.
+          <h1 className="mt-5 text-4xl sm:text-5xl lg:text-6xl xl:text-[4.25rem] text-balance">
+            SEO that gets you found on Google and understood by AI.
           </h1>
           <p className="mt-6 flex items-center gap-2 label-mono opacity-80">
             <span aria-hidden className="block w-2 h-2 rounded-full bg-[color:var(--maroon)]" />

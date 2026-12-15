@@ -27,7 +27,7 @@ export default function Services() {
       <div className="grid md:grid-cols-[1fr_2fr] gap-8 md:gap-14">
         <div>
           <p className="label-mono opacity-70">What I do</p>
-          <h2 className="mt-3 text-4xl md:text-5xl">SEO for Google and for AI answers.</h2>
+          <h2 className="mt-3 text-4xl md:text-5xl">What I work on, from crawl to citation.</h2>
         </div>
         <ul className="divide-y divide-[color:var(--line)] border-y border-[color:var(--line)]">
           {services.map((s) => (
