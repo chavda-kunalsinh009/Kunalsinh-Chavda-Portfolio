@@ -33,7 +33,7 @@ export default function Footer() {
       <div className="ed-container py-14 grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <p className="font-serif-display text-3xl leading-tight max-w-sm">
-            SEO that gets you found on Google and understood by AI.
+            Built on real data, written for people, structured for AI.
           </p>
           <p className="mt-4 text-sm opacity-70 max-w-sm">
             SEO Engineer based in Ahmedabad, India, working with teams in Australia, the USA and beyond.
